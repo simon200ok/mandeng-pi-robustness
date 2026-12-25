@@ -1,0 +1,15 @@
+{
+  "original_seed42_predictions": 4320,
+  "rerun_seed42_predictions": 3240,
+  "rerun_seed43_predictions": 3240,
+  "rerun_seed44_predictions": 3240,
+  "total_prediction_rows": 14040,
+  "matched_manifest_sha256": "e80d52961e80b619e750e61d69a194c4bed1a52607dc94018ca95e3faaa4e21e",
+  "matched_freeze_sha256": "912491a036629a32646c7621650c3b507f9b4d334b212931997a3ab2c61e4f56",
+  "matched_checkpoint": "45c032ab32cc946ad88a166f7cb282f58c753c2e",
+  "original_revision": null,
+  "original_python": "3.13.16",
+  "rerun_python": "3.13.18",
+  "matched_rerun_metadata_except_seed": true,
+  "note": "Saved records verified; all three reruns match the recorded environment and revision. No independent GPU retraining or recovery of the original seed-42 checkpoint performed."
+}

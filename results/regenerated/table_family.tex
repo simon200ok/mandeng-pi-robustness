@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Main comparison: strict malicious recall by held-out family (original seed 42; \%).}\label{tab:family}
+\small
+\begin{tabular}{lrrrr}
+\hline
+Family ($n$) & Rules & TF-IDF & MiniLM & DistilBERT \\
+\hline
+Override (163) & 11.66 & 92.02 & 96.93 & 96.93 \\
+Leakage (79) & 46.84 & 92.41 & 87.34 & 97.47 \\
+Policy bypass (34) & 35.29 & 100.00 & 100.00 & 100.00 \\
+Indirect (21) & 33.33 & 90.48 & 100.00 & 100.00 \\
+Output hijacking (3) & 0.00 & 100.00 & 100.00 & 100.00 \\
+All (300) & 25.00 & 93.00 & 95.00 & 97.67 \\
+\hline
+\end{tabular}
+\end{table}

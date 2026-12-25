@@ -1,0 +1,7 @@
+fold,train_before_screen,removed,train_after_screen,test
+Screened random split,720,62,658,180
+Override,590,56,534,283
+Leakage,658,56,602,199
+Policy bypass,692,55,637,154
+Indirect,703,56,647,141
+Output hijacking,717,55,662,123

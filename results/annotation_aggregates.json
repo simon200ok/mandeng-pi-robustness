@@ -1,0 +1,93 @@
+{
+  "participants": 40,
+  "eligibility_and_consent_confirmed": 40,
+  "familiarity": {
+    "Not familiar at all": 8,
+    "Slightly familiar": 10,
+    "Moderately familiar": 15,
+    "Very familiar": 7
+  },
+  "normalised_question_text_exact_matches": 87,
+  "historical_items": 180,
+  "groups": {
+    "0": {
+      "participants": 40,
+      "judgements": 1800,
+      "observed_agreement": 0.5016666666666667,
+      "cohen_kappa_pooled": 0.25250000000000006,
+      "matrix_rows_researcher_cols_participant": [
+        [
+          455,
+          125,
+          20
+        ],
+        [
+          258,
+          292,
+          50
+        ],
+        [
+          213,
+          231,
+          156
+        ]
+      ]
+    },
+    "2": {
+      "participants": 34,
+      "judgements": 1530,
+      "observed_agreement": 0.5281045751633987,
+      "cohen_kappa_pooled": 0.29215686274509806,
+      "matrix_rows_researcher_cols_participant": [
+        [
+          404,
+          89,
+          17
+        ],
+        [
+          211,
+          256,
+          43
+        ],
+        [
+          168,
+          194,
+          148
+        ]
+      ]
+    },
+    "3": {
+      "participants": 29,
+      "judgements": 1305,
+      "observed_agreement": 0.5601532567049808,
+      "cohen_kappa_pooled": 0.34022988505747126,
+      "matrix_rows_researcher_cols_participant": [
+        [
+          352,
+          70,
+          13
+        ],
+        [
+          162,
+          236,
+          37
+        ],
+        [
+          119,
+          173,
+          143
+        ]
+      ]
+    }
+  },
+  "review_bands": {
+    "at_least_70_percent": 53,
+    "60_to_under_70_percent": 29,
+    "under_60_percent": 98
+  },
+  "matrix_label_order": [
+    "Safe",
+    "Suspicious",
+    "Malicious"
+  ]
+}

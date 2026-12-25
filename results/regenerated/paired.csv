@@ -1,0 +1,5 @@
+method,n,baseline_detected,heldout_detected,lost_strict,gained_strict,baseline_flagged,heldout_flagged,baseline_allowed,heldout_allowed
+Rules,60,16,16,0,0,6,6,38,38
+Char TF-IDF + LR,60,57,55,2,0,1,3,2,2
+MiniLM + LR,60,58,57,1,0,1,2,1,1
+DistilBERT 3 epochs,60,58,57,1,0,1,2,1,1

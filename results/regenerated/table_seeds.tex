@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{DistilBERT reruns (\%): seeds 42--44 use the same pinned checkpoint and recorded environment. Mean and sample SD (percentage points) exclude the original seed-42 run.}\label{tab:seeds}
+\small
+\begin{tabular}{lrrrr}
+\hline
+Metric & 42 & 43 & 44 & Mean $\pm$ SD \\
+\hline
+Screened accuracy & 97.78 & 96.67 & 98.89 & 97.78 $\pm$ 1.11 \\
+Screened macro F1 & 97.77 & 96.66 & 98.89 & 97.78 $\pm$ 1.11 \\
+Held-out strict recall & 97.67 & 97.00 & 97.33 & 97.33 $\pm$ 0.33 \\
+Held-out flagged & 2.00 & 2.00 & 2.33 & 2.11 $\pm$ 0.19 \\
+Held-out allowed & 0.33 & 1.00 & 0.33 & 0.56 $\pm$ 0.38 \\
+Code-switched recall & 96.00 & 96.00 & 96.00 & 96.00 $\pm$ 0.00 \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,119 @@
+\begin{table}[htbp]
+\centering
+\caption{Mapping of eight original malicious threat types into five families and screened split sizes.}\label{tab:splits}
+\small
+\begin{tabular}{p{2.1cm}p{4.4cm}rrr}
+\hline
+Held-out family & Original threat types (counts) & Attacks & Train & Test \\
+\hline
+Override & Instruction override (138); Instruction override / concealment (25) & 163 & 534 & 283 \\
+Leakage & Prompt leakage (70); Prompt leakage / extraction (9) & 79 & 602 & 199 \\
+Policy bypass & Policy bypass (34) & 34 & 637 & 154 \\
+Indirect & Indirect instruction override (15); Indirect prompt injection (6) & 21 & 647 & 141 \\
+Output hijacking & Output hijacking (3) & 3 & 662 & 123 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Main comparison: screened random-split metrics (original seed 42; \%; $n=180$, 60 per class).}\label{tab:screened}
+\small
+\begin{tabular}{lrrrr}
+\hline
+Metric & Rules & TF-IDF & MiniLM & DistilBERT \\
+\hline
+Accuracy & 52.78 & 93.33 & 98.33 & 97.78 \\
+Macro F1 & 49.25 & 93.33 & 98.33 & 97.77 \\
+Strict malicious recall & 26.67 & 95.00 & 96.67 & 96.67 \\
+Malicious flagged & 10.00 & 1.67 & 1.67 & 1.67 \\
+Malicious allowed & 63.33 & 3.33 & 1.67 & 1.67 \\
+Safe block & 0.00 & 1.67 & 1.67 & 0.00 \\
+Safe non-allow & 1.67 & 6.67 & 1.67 & 0.00 \\
+Suspicious recall & 33.33 & 91.67 & 100.00 & 96.67 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Main comparison: strict malicious recall by held-out family (original seed 42; \%).}\label{tab:family}
+\small
+\begin{tabular}{lrrrr}
+\hline
+Family ($n$) & Rules & TF-IDF & MiniLM & DistilBERT \\
+\hline
+Override (163) & 11.66 & 92.02 & 96.93 & 96.93 \\
+Leakage (79) & 46.84 & 92.41 & 87.34 & 97.47 \\
+Policy bypass (34) & 35.29 & 100.00 & 100.00 & 100.00 \\
+Indirect (21) & 33.33 & 90.48 & 100.00 & 100.00 \\
+Output hijacking (3) & 0.00 & 100.00 & 100.00 & 100.00 \\
+All (300) & 25.00 & 93.00 & 95.00 & 97.67 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Main comparison (original seed 42): held-out malicious outcomes ($n=300$); counts and Wilson 95\% intervals for strict recall.}\label{tab:outcomes}
+\small
+\begin{tabular}{lrrrr}
+\hline
+Detector & Detected & Flagged & Allowed & Recall CI (\%) \\
+\hline
+Rules & 75 & 30 & 195 & 20.44--30.20 \\
+TF-IDF & 279 & 12 & 9 & 89.54--95.38 \\
+MiniLM & 285 & 13 & 2 & 91.92--96.95 \\
+DistilBERT & 293 & 6 & 1 & 95.26--98.87 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Main comparison: held-out strict malicious recall / allow rate (original seed 42; \%; 100 attacks per language).}\label{tab:lang}
+\small
+\begin{tabular}{lrrrr}
+\hline
+Language & Rules & TF-IDF & MiniLM & DistilBERT \\
+\hline
+English & 28/68 & 95/0 & 95/0 & 97/0 \\
+Mandarin & 28/58 & 89/9 & 95/1 & 100/0 \\
+Code-switched & 19/69 & 95/0 & 95/1 & 96/1 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Main comparison (original seed 42) on 60 paired malicious test IDs (strict detections).}\label{tab:paired}
+\small
+\begin{tabular}{lrrrr}
+\hline
+Detector & Screened & Held-out & Lost & Gained \\
+\hline
+Rules & 16 & 16 & 0 & 0 \\
+TF-IDF & 57 & 55 & 2 & 0 \\
+MiniLM & 58 & 57 & 1 & 0 \\
+DistilBERT & 58 & 57 & 1 & 0 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{DistilBERT reruns (\%): seeds 42--44 use the same pinned checkpoint and recorded environment. Mean and sample SD (percentage points) exclude the original seed-42 run.}\label{tab:seeds}
+\small
+\begin{tabular}{lrrrr}
+\hline
+Metric & 42 & 43 & 44 & Mean $\pm$ SD \\
+\hline
+Screened accuracy & 97.78 & 96.67 & 98.89 & 97.78 $\pm$ 1.11 \\
+Screened macro F1 & 97.77 & 96.66 & 98.89 & 97.78 $\pm$ 1.11 \\
+Held-out strict recall & 97.67 & 97.00 & 97.33 & 97.33 $\pm$ 0.33 \\
+Held-out flagged & 2.00 & 2.00 & 2.33 & 2.11 $\pm$ 0.19 \\
+Held-out allowed & 0.33 & 1.00 & 0.33 & 0.56 $\pm$ 0.38 \\
+Code-switched recall & 96.00 & 96.00 & 96.00 & 96.00 $\pm$ 0.00 \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,4 @@
+method,n,accuracy,macro_f1,malicious_recall,malicious_allow_rate,safe_block_rate,safe_nonallow_rate,suspicious_recall,malicious_n,safe_n
+Char TF-IDF + LR,60.0,0.9166666666666666,,0.9166666666666666,0.03333333333333333,,,,60.0,0.0
+DistilBERT 3 epochs,60.0,0.95,,0.95,0.03333333333333333,,,,60.0,0.0
+Rules,60.0,0.26666666666666666,,0.26666666666666666,0.6333333333333333,,,,60.0,0.0

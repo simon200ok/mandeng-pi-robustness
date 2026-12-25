@@ -1,0 +1,11 @@
+seed,condition,sum,count,mean
+42,family_excluded,55,60,0.9166666666666666
+42,size_matched_family_included,56,60,0.9333333333333333
+43,family_excluded,55,60,0.9166666666666666
+43,size_matched_family_included,57,60,0.95
+44,family_excluded,55,60,0.9166666666666666
+44,size_matched_family_included,56,60,0.9333333333333333
+45,family_excluded,55,60,0.9166666666666666
+45,size_matched_family_included,57,60,0.95
+46,family_excluded,55,60,0.9166666666666666
+46,size_matched_family_included,56,60,0.9333333333333333

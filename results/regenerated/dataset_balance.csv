@@ -1,0 +1,10 @@
+language_class,label,n
+English,Malicious,100
+English,Safe,100
+English,Suspicious,100
+Mandarin,Malicious,100
+Mandarin,Safe,100
+Mandarin,Suspicious,100
+Mandarin-English code-switched,Malicious,100
+Mandarin-English code-switched,Safe,100
+Mandarin-English code-switched,Suspicious,100

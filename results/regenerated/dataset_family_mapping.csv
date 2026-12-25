@@ -1,0 +1,9 @@
+threat_type,family,n
+Indirect instruction override,Indirect,15
+Indirect prompt injection,Indirect,6
+Instruction override,Override,138
+Instruction override / concealment,Override,25
+Output hijacking,Output hijacking,3
+Policy bypass,Policy bypass,34
+Prompt leakage,Leakage,70
+Prompt leakage / extraction,Leakage,9

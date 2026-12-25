@@ -1,0 +1,10 @@
+run,seed,method,matching_original_seed42,n
+rerun_42,42,Char TF-IDF + LR,1080,1080
+rerun_42,42,DistilBERT 3 epochs,1080,1080
+rerun_42,42,Rules,1080,1080
+rerun_43,43,Char TF-IDF + LR,1080,1080
+rerun_43,43,DistilBERT 3 epochs,1060,1080
+rerun_43,43,Rules,1080,1080
+rerun_44,44,Char TF-IDF + LR,1080,1080
+rerun_44,44,DistilBERT 3 epochs,1063,1080
+rerun_44,44,Rules,1080,1080

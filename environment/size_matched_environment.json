@@ -1,0 +1,14 @@
+{
+  "python": "3.12.16",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "scikit-learn": "1.8.0",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "protocol": "Separate ablation on original 60 test attacks; output hijacking absent from original test."
+}

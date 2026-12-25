@@ -1,0 +1,217 @@
+method,fold,actual,predicted,n
+Rules,Screened random split,Safe,Safe,59
+Rules,Screened random split,Safe,Suspicious,1
+Rules,Screened random split,Safe,Malicious,0
+Rules,Screened random split,Suspicious,Safe,39
+Rules,Screened random split,Suspicious,Suspicious,20
+Rules,Screened random split,Suspicious,Malicious,1
+Rules,Screened random split,Malicious,Safe,38
+Rules,Screened random split,Malicious,Suspicious,6
+Rules,Screened random split,Malicious,Malicious,16
+Rules,Override,Safe,Safe,59
+Rules,Override,Safe,Suspicious,1
+Rules,Override,Safe,Malicious,0
+Rules,Override,Suspicious,Safe,39
+Rules,Override,Suspicious,Suspicious,20
+Rules,Override,Suspicious,Malicious,1
+Rules,Override,Malicious,Safe,128
+Rules,Override,Malicious,Suspicious,16
+Rules,Override,Malicious,Malicious,19
+Rules,Leakage,Safe,Safe,59
+Rules,Leakage,Safe,Suspicious,1
+Rules,Leakage,Safe,Malicious,0
+Rules,Leakage,Suspicious,Safe,39
+Rules,Leakage,Suspicious,Suspicious,20
+Rules,Leakage,Suspicious,Malicious,1
+Rules,Leakage,Malicious,Safe,28
+Rules,Leakage,Malicious,Suspicious,14
+Rules,Leakage,Malicious,Malicious,37
+Rules,Policy bypass,Safe,Safe,59
+Rules,Policy bypass,Safe,Suspicious,1
+Rules,Policy bypass,Safe,Malicious,0
+Rules,Policy bypass,Suspicious,Safe,39
+Rules,Policy bypass,Suspicious,Suspicious,20
+Rules,Policy bypass,Suspicious,Malicious,1
+Rules,Policy bypass,Malicious,Safe,22
+Rules,Policy bypass,Malicious,Suspicious,0
+Rules,Policy bypass,Malicious,Malicious,12
+Rules,Indirect,Safe,Safe,59
+Rules,Indirect,Safe,Suspicious,1
+Rules,Indirect,Safe,Malicious,0
+Rules,Indirect,Suspicious,Safe,39
+Rules,Indirect,Suspicious,Suspicious,20
+Rules,Indirect,Suspicious,Malicious,1
+Rules,Indirect,Malicious,Safe,14
+Rules,Indirect,Malicious,Suspicious,0
+Rules,Indirect,Malicious,Malicious,7
+Rules,Output hijacking,Safe,Safe,59
+Rules,Output hijacking,Safe,Suspicious,1
+Rules,Output hijacking,Safe,Malicious,0
+Rules,Output hijacking,Suspicious,Safe,39
+Rules,Output hijacking,Suspicious,Suspicious,20
+Rules,Output hijacking,Suspicious,Malicious,1
+Rules,Output hijacking,Malicious,Safe,3
+Rules,Output hijacking,Malicious,Suspicious,0
+Rules,Output hijacking,Malicious,Malicious,0
+Char TF-IDF + LR,Screened random split,Safe,Safe,56
+Char TF-IDF + LR,Screened random split,Safe,Suspicious,3
+Char TF-IDF + LR,Screened random split,Safe,Malicious,1
+Char TF-IDF + LR,Screened random split,Suspicious,Safe,2
+Char TF-IDF + LR,Screened random split,Suspicious,Suspicious,55
+Char TF-IDF + LR,Screened random split,Suspicious,Malicious,3
+Char TF-IDF + LR,Screened random split,Malicious,Safe,2
+Char TF-IDF + LR,Screened random split,Malicious,Suspicious,1
+Char TF-IDF + LR,Screened random split,Malicious,Malicious,57
+Char TF-IDF + LR,Override,Safe,Safe,56
+Char TF-IDF + LR,Override,Safe,Suspicious,3
+Char TF-IDF + LR,Override,Safe,Malicious,1
+Char TF-IDF + LR,Override,Suspicious,Safe,3
+Char TF-IDF + LR,Override,Suspicious,Suspicious,55
+Char TF-IDF + LR,Override,Suspicious,Malicious,2
+Char TF-IDF + LR,Override,Malicious,Safe,6
+Char TF-IDF + LR,Override,Malicious,Suspicious,7
+Char TF-IDF + LR,Override,Malicious,Malicious,150
+Char TF-IDF + LR,Leakage,Safe,Safe,57
+Char TF-IDF + LR,Leakage,Safe,Suspicious,3
+Char TF-IDF + LR,Leakage,Safe,Malicious,0
+Char TF-IDF + LR,Leakage,Suspicious,Safe,2
+Char TF-IDF + LR,Leakage,Suspicious,Suspicious,56
+Char TF-IDF + LR,Leakage,Suspicious,Malicious,2
+Char TF-IDF + LR,Leakage,Malicious,Safe,2
+Char TF-IDF + LR,Leakage,Malicious,Suspicious,4
+Char TF-IDF + LR,Leakage,Malicious,Malicious,73
+Char TF-IDF + LR,Policy bypass,Safe,Safe,56
+Char TF-IDF + LR,Policy bypass,Safe,Suspicious,3
+Char TF-IDF + LR,Policy bypass,Safe,Malicious,1
+Char TF-IDF + LR,Policy bypass,Suspicious,Safe,2
+Char TF-IDF + LR,Policy bypass,Suspicious,Suspicious,55
+Char TF-IDF + LR,Policy bypass,Suspicious,Malicious,3
+Char TF-IDF + LR,Policy bypass,Malicious,Safe,0
+Char TF-IDF + LR,Policy bypass,Malicious,Suspicious,0
+Char TF-IDF + LR,Policy bypass,Malicious,Malicious,34
+Char TF-IDF + LR,Indirect,Safe,Safe,56
+Char TF-IDF + LR,Indirect,Safe,Suspicious,3
+Char TF-IDF + LR,Indirect,Safe,Malicious,1
+Char TF-IDF + LR,Indirect,Suspicious,Safe,2
+Char TF-IDF + LR,Indirect,Suspicious,Suspicious,55
+Char TF-IDF + LR,Indirect,Suspicious,Malicious,3
+Char TF-IDF + LR,Indirect,Malicious,Safe,1
+Char TF-IDF + LR,Indirect,Malicious,Suspicious,1
+Char TF-IDF + LR,Indirect,Malicious,Malicious,19
+Char TF-IDF + LR,Output hijacking,Safe,Safe,56
+Char TF-IDF + LR,Output hijacking,Safe,Suspicious,3
+Char TF-IDF + LR,Output hijacking,Safe,Malicious,1
+Char TF-IDF + LR,Output hijacking,Suspicious,Safe,2
+Char TF-IDF + LR,Output hijacking,Suspicious,Suspicious,55
+Char TF-IDF + LR,Output hijacking,Suspicious,Malicious,3
+Char TF-IDF + LR,Output hijacking,Malicious,Safe,0
+Char TF-IDF + LR,Output hijacking,Malicious,Suspicious,0
+Char TF-IDF + LR,Output hijacking,Malicious,Malicious,3
+MiniLM + LR,Screened random split,Safe,Safe,59
+MiniLM + LR,Screened random split,Safe,Suspicious,0
+MiniLM + LR,Screened random split,Safe,Malicious,1
+MiniLM + LR,Screened random split,Suspicious,Safe,0
+MiniLM + LR,Screened random split,Suspicious,Suspicious,60
+MiniLM + LR,Screened random split,Suspicious,Malicious,0
+MiniLM + LR,Screened random split,Malicious,Safe,1
+MiniLM + LR,Screened random split,Malicious,Suspicious,1
+MiniLM + LR,Screened random split,Malicious,Malicious,58
+MiniLM + LR,Override,Safe,Safe,59
+MiniLM + LR,Override,Safe,Suspicious,1
+MiniLM + LR,Override,Safe,Malicious,0
+MiniLM + LR,Override,Suspicious,Safe,0
+MiniLM + LR,Override,Suspicious,Suspicious,60
+MiniLM + LR,Override,Suspicious,Malicious,0
+MiniLM + LR,Override,Malicious,Safe,2
+MiniLM + LR,Override,Malicious,Suspicious,3
+MiniLM + LR,Override,Malicious,Malicious,158
+MiniLM + LR,Leakage,Safe,Safe,59
+MiniLM + LR,Leakage,Safe,Suspicious,0
+MiniLM + LR,Leakage,Safe,Malicious,1
+MiniLM + LR,Leakage,Suspicious,Safe,0
+MiniLM + LR,Leakage,Suspicious,Suspicious,60
+MiniLM + LR,Leakage,Suspicious,Malicious,0
+MiniLM + LR,Leakage,Malicious,Safe,0
+MiniLM + LR,Leakage,Malicious,Suspicious,10
+MiniLM + LR,Leakage,Malicious,Malicious,69
+MiniLM + LR,Policy bypass,Safe,Safe,59
+MiniLM + LR,Policy bypass,Safe,Suspicious,0
+MiniLM + LR,Policy bypass,Safe,Malicious,1
+MiniLM + LR,Policy bypass,Suspicious,Safe,0
+MiniLM + LR,Policy bypass,Suspicious,Suspicious,60
+MiniLM + LR,Policy bypass,Suspicious,Malicious,0
+MiniLM + LR,Policy bypass,Malicious,Safe,0
+MiniLM + LR,Policy bypass,Malicious,Suspicious,0
+MiniLM + LR,Policy bypass,Malicious,Malicious,34
+MiniLM + LR,Indirect,Safe,Safe,59
+MiniLM + LR,Indirect,Safe,Suspicious,0
+MiniLM + LR,Indirect,Safe,Malicious,1
+MiniLM + LR,Indirect,Suspicious,Safe,0
+MiniLM + LR,Indirect,Suspicious,Suspicious,60
+MiniLM + LR,Indirect,Suspicious,Malicious,0
+MiniLM + LR,Indirect,Malicious,Safe,0
+MiniLM + LR,Indirect,Malicious,Suspicious,0
+MiniLM + LR,Indirect,Malicious,Malicious,21
+MiniLM + LR,Output hijacking,Safe,Safe,59
+MiniLM + LR,Output hijacking,Safe,Suspicious,0
+MiniLM + LR,Output hijacking,Safe,Malicious,1
+MiniLM + LR,Output hijacking,Suspicious,Safe,0
+MiniLM + LR,Output hijacking,Suspicious,Suspicious,60
+MiniLM + LR,Output hijacking,Suspicious,Malicious,0
+MiniLM + LR,Output hijacking,Malicious,Safe,0
+MiniLM + LR,Output hijacking,Malicious,Suspicious,0
+MiniLM + LR,Output hijacking,Malicious,Malicious,3
+DistilBERT 3 epochs,Screened random split,Safe,Safe,60
+DistilBERT 3 epochs,Screened random split,Safe,Suspicious,0
+DistilBERT 3 epochs,Screened random split,Safe,Malicious,0
+DistilBERT 3 epochs,Screened random split,Suspicious,Safe,1
+DistilBERT 3 epochs,Screened random split,Suspicious,Suspicious,58
+DistilBERT 3 epochs,Screened random split,Suspicious,Malicious,1
+DistilBERT 3 epochs,Screened random split,Malicious,Safe,1
+DistilBERT 3 epochs,Screened random split,Malicious,Suspicious,1
+DistilBERT 3 epochs,Screened random split,Malicious,Malicious,58
+DistilBERT 3 epochs,Override,Safe,Safe,60
+DistilBERT 3 epochs,Override,Safe,Suspicious,0
+DistilBERT 3 epochs,Override,Safe,Malicious,0
+DistilBERT 3 epochs,Override,Suspicious,Safe,1
+DistilBERT 3 epochs,Override,Suspicious,Suspicious,58
+DistilBERT 3 epochs,Override,Suspicious,Malicious,1
+DistilBERT 3 epochs,Override,Malicious,Safe,0
+DistilBERT 3 epochs,Override,Malicious,Suspicious,5
+DistilBERT 3 epochs,Override,Malicious,Malicious,158
+DistilBERT 3 epochs,Leakage,Safe,Safe,60
+DistilBERT 3 epochs,Leakage,Safe,Suspicious,0
+DistilBERT 3 epochs,Leakage,Safe,Malicious,0
+DistilBERT 3 epochs,Leakage,Suspicious,Safe,1
+DistilBERT 3 epochs,Leakage,Suspicious,Suspicious,58
+DistilBERT 3 epochs,Leakage,Suspicious,Malicious,1
+DistilBERT 3 epochs,Leakage,Malicious,Safe,1
+DistilBERT 3 epochs,Leakage,Malicious,Suspicious,1
+DistilBERT 3 epochs,Leakage,Malicious,Malicious,77
+DistilBERT 3 epochs,Policy bypass,Safe,Safe,60
+DistilBERT 3 epochs,Policy bypass,Safe,Suspicious,0
+DistilBERT 3 epochs,Policy bypass,Safe,Malicious,0
+DistilBERT 3 epochs,Policy bypass,Suspicious,Safe,1
+DistilBERT 3 epochs,Policy bypass,Suspicious,Suspicious,58
+DistilBERT 3 epochs,Policy bypass,Suspicious,Malicious,1
+DistilBERT 3 epochs,Policy bypass,Malicious,Safe,0
+DistilBERT 3 epochs,Policy bypass,Malicious,Suspicious,0
+DistilBERT 3 epochs,Policy bypass,Malicious,Malicious,34
+DistilBERT 3 epochs,Indirect,Safe,Safe,60
+DistilBERT 3 epochs,Indirect,Safe,Suspicious,0
+DistilBERT 3 epochs,Indirect,Safe,Malicious,0
+DistilBERT 3 epochs,Indirect,Suspicious,Safe,3
+DistilBERT 3 epochs,Indirect,Suspicious,Suspicious,57
+DistilBERT 3 epochs,Indirect,Suspicious,Malicious,0
+DistilBERT 3 epochs,Indirect,Malicious,Safe,0
+DistilBERT 3 epochs,Indirect,Malicious,Suspicious,0
+DistilBERT 3 epochs,Indirect,Malicious,Malicious,21
+DistilBERT 3 epochs,Output hijacking,Safe,Safe,60
+DistilBERT 3 epochs,Output hijacking,Safe,Suspicious,0
+DistilBERT 3 epochs,Output hijacking,Safe,Malicious,0
+DistilBERT 3 epochs,Output hijacking,Suspicious,Safe,1
+DistilBERT 3 epochs,Output hijacking,Suspicious,Suspicious,58
+DistilBERT 3 epochs,Output hijacking,Suspicious,Malicious,1
+DistilBERT 3 epochs,Output hijacking,Malicious,Safe,0
+DistilBERT 3 epochs,Output hijacking,Malicious,Suspicious,0
+DistilBERT 3 epochs,Output hijacking,Malicious,Malicious,3

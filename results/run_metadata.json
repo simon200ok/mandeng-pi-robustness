@@ -1,0 +1,55 @@
+{
+  "sha256": "265aa572ae8248a9e5c58bfc9ff71def51b9ae25f725c443ff06ee29db0e1ca9",
+  "python": "3.13.16",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "audit_threshold": 0.8,
+  "folds": {
+    "Screened random split": {
+      "train": 658,
+      "test": 180,
+      "removed_neighbours": 62,
+      "before_screening": 720
+    },
+    "Override": {
+      "train": 534,
+      "test": 283,
+      "removed_neighbours": 56,
+      "before_screening": 590
+    },
+    "Leakage": {
+      "train": 602,
+      "test": 199,
+      "removed_neighbours": 56,
+      "before_screening": 658
+    },
+    "Policy bypass": {
+      "train": 637,
+      "test": 154,
+      "removed_neighbours": 55,
+      "before_screening": 692
+    },
+    "Indirect": {
+      "train": 647,
+      "test": 141,
+      "removed_neighbours": 56,
+      "before_screening": 703
+    },
+    "Output hijacking": {
+      "train": 662,
+      "test": 123,
+      "removed_neighbours": 55,
+      "before_screening": 717
+    }
+  },
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "sentence-transformers": "5.7.0",
+  "hardware": "Tesla T4",
+  "methods": [
+    "Char TF-IDF + LR",
+    "DistilBERT 3 epochs",
+    "MiniLM + LR",
+    "Rules"
+  ]
+}

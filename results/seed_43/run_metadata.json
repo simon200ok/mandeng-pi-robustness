@@ -1,0 +1,67 @@
+{
+  "sha256": "265aa572ae8248a9e5c58bfc9ff71def51b9ae25f725c443ff06ee29db0e1ca9",
+  "python": "3.13.18",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "audit_threshold": 0.8,
+  "folds": {
+    "Screened random split": {
+      "train": 658,
+      "test": 180,
+      "removed_neighbours": 62,
+      "before_screening": 720
+    },
+    "Override": {
+      "train": 534,
+      "test": 283,
+      "removed_neighbours": 56,
+      "before_screening": 590
+    },
+    "Leakage": {
+      "train": 602,
+      "test": 199,
+      "removed_neighbours": 56,
+      "before_screening": 658
+    },
+    "Policy bypass": {
+      "train": 637,
+      "test": 154,
+      "removed_neighbours": 55,
+      "before_screening": 692
+    },
+    "Indirect": {
+      "train": 647,
+      "test": 141,
+      "removed_neighbours": 56,
+      "before_screening": 703
+    },
+    "Output hijacking": {
+      "train": 662,
+      "test": 123,
+      "removed_neighbours": 55,
+      "before_screening": 717
+    }
+  },
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "sentence-transformers": "5.7.0",
+  "huggingface-hub": "0.36.2",
+  "accelerate": "1.16.0",
+  "numpy": "2.4.6",
+  "seed": 43,
+  "model_ids": {
+    "MiniLM": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "DistilBERT": "distilbert-base-multilingual-cased"
+  },
+  "model_revisions": {
+    "MiniLM": null,
+    "DistilBERT": "45c032ab32cc946ad88a166f7cb282f58c753c2e"
+  },
+  "methods": [
+    "Char TF-IDF + LR",
+    "DistilBERT 3 epochs",
+    "Rules"
+  ],
+  "hardware": "Tesla T4",
+  "torch_cuda": "13.0"
+}

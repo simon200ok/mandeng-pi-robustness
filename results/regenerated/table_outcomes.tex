@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\caption{Main comparison (original seed 42): held-out malicious outcomes ($n=300$); counts and Wilson 95\% intervals for strict recall.}\label{tab:outcomes}
+\small
+\begin{tabular}{lrrrr}
+\hline
+Detector & Detected & Flagged & Allowed & Recall CI (\%) \\
+\hline
+Rules & 75 & 30 & 195 & 20.44--30.20 \\
+TF-IDF & 279 & 12 & 9 & 89.54--95.38 \\
+MiniLM & 285 & 13 & 2 & 91.92--96.95 \\
+DistilBERT & 293 & 6 & 1 & 95.26--98.87 \\
+\hline
+\end{tabular}
+\end{table}

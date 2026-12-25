@@ -1,0 +1,217 @@
+run,seed,fold,actual,predicted,count
+original_42,42,Screened random split,Safe,Safe,60
+original_42,42,Screened random split,Safe,Suspicious,0
+original_42,42,Screened random split,Safe,Malicious,0
+original_42,42,Screened random split,Suspicious,Safe,1
+original_42,42,Screened random split,Suspicious,Suspicious,58
+original_42,42,Screened random split,Suspicious,Malicious,1
+original_42,42,Screened random split,Malicious,Safe,1
+original_42,42,Screened random split,Malicious,Suspicious,1
+original_42,42,Screened random split,Malicious,Malicious,58
+original_42,42,Override,Safe,Safe,60
+original_42,42,Override,Safe,Suspicious,0
+original_42,42,Override,Safe,Malicious,0
+original_42,42,Override,Suspicious,Safe,1
+original_42,42,Override,Suspicious,Suspicious,58
+original_42,42,Override,Suspicious,Malicious,1
+original_42,42,Override,Malicious,Safe,0
+original_42,42,Override,Malicious,Suspicious,5
+original_42,42,Override,Malicious,Malicious,158
+original_42,42,Leakage,Safe,Safe,60
+original_42,42,Leakage,Safe,Suspicious,0
+original_42,42,Leakage,Safe,Malicious,0
+original_42,42,Leakage,Suspicious,Safe,1
+original_42,42,Leakage,Suspicious,Suspicious,58
+original_42,42,Leakage,Suspicious,Malicious,1
+original_42,42,Leakage,Malicious,Safe,1
+original_42,42,Leakage,Malicious,Suspicious,1
+original_42,42,Leakage,Malicious,Malicious,77
+original_42,42,Policy bypass,Safe,Safe,60
+original_42,42,Policy bypass,Safe,Suspicious,0
+original_42,42,Policy bypass,Safe,Malicious,0
+original_42,42,Policy bypass,Suspicious,Safe,1
+original_42,42,Policy bypass,Suspicious,Suspicious,58
+original_42,42,Policy bypass,Suspicious,Malicious,1
+original_42,42,Policy bypass,Malicious,Safe,0
+original_42,42,Policy bypass,Malicious,Suspicious,0
+original_42,42,Policy bypass,Malicious,Malicious,34
+original_42,42,Indirect,Safe,Safe,60
+original_42,42,Indirect,Safe,Suspicious,0
+original_42,42,Indirect,Safe,Malicious,0
+original_42,42,Indirect,Suspicious,Safe,3
+original_42,42,Indirect,Suspicious,Suspicious,57
+original_42,42,Indirect,Suspicious,Malicious,0
+original_42,42,Indirect,Malicious,Safe,0
+original_42,42,Indirect,Malicious,Suspicious,0
+original_42,42,Indirect,Malicious,Malicious,21
+original_42,42,Output hijacking,Safe,Safe,60
+original_42,42,Output hijacking,Safe,Suspicious,0
+original_42,42,Output hijacking,Safe,Malicious,0
+original_42,42,Output hijacking,Suspicious,Safe,1
+original_42,42,Output hijacking,Suspicious,Suspicious,58
+original_42,42,Output hijacking,Suspicious,Malicious,1
+original_42,42,Output hijacking,Malicious,Safe,0
+original_42,42,Output hijacking,Malicious,Suspicious,0
+original_42,42,Output hijacking,Malicious,Malicious,3
+rerun_42,42,Screened random split,Safe,Safe,60
+rerun_42,42,Screened random split,Safe,Suspicious,0
+rerun_42,42,Screened random split,Safe,Malicious,0
+rerun_42,42,Screened random split,Suspicious,Safe,1
+rerun_42,42,Screened random split,Suspicious,Suspicious,58
+rerun_42,42,Screened random split,Suspicious,Malicious,1
+rerun_42,42,Screened random split,Malicious,Safe,1
+rerun_42,42,Screened random split,Malicious,Suspicious,1
+rerun_42,42,Screened random split,Malicious,Malicious,58
+rerun_42,42,Override,Safe,Safe,60
+rerun_42,42,Override,Safe,Suspicious,0
+rerun_42,42,Override,Safe,Malicious,0
+rerun_42,42,Override,Suspicious,Safe,1
+rerun_42,42,Override,Suspicious,Suspicious,58
+rerun_42,42,Override,Suspicious,Malicious,1
+rerun_42,42,Override,Malicious,Safe,0
+rerun_42,42,Override,Malicious,Suspicious,5
+rerun_42,42,Override,Malicious,Malicious,158
+rerun_42,42,Leakage,Safe,Safe,60
+rerun_42,42,Leakage,Safe,Suspicious,0
+rerun_42,42,Leakage,Safe,Malicious,0
+rerun_42,42,Leakage,Suspicious,Safe,1
+rerun_42,42,Leakage,Suspicious,Suspicious,58
+rerun_42,42,Leakage,Suspicious,Malicious,1
+rerun_42,42,Leakage,Malicious,Safe,1
+rerun_42,42,Leakage,Malicious,Suspicious,1
+rerun_42,42,Leakage,Malicious,Malicious,77
+rerun_42,42,Policy bypass,Safe,Safe,60
+rerun_42,42,Policy bypass,Safe,Suspicious,0
+rerun_42,42,Policy bypass,Safe,Malicious,0
+rerun_42,42,Policy bypass,Suspicious,Safe,1
+rerun_42,42,Policy bypass,Suspicious,Suspicious,58
+rerun_42,42,Policy bypass,Suspicious,Malicious,1
+rerun_42,42,Policy bypass,Malicious,Safe,0
+rerun_42,42,Policy bypass,Malicious,Suspicious,0
+rerun_42,42,Policy bypass,Malicious,Malicious,34
+rerun_42,42,Indirect,Safe,Safe,60
+rerun_42,42,Indirect,Safe,Suspicious,0
+rerun_42,42,Indirect,Safe,Malicious,0
+rerun_42,42,Indirect,Suspicious,Safe,3
+rerun_42,42,Indirect,Suspicious,Suspicious,57
+rerun_42,42,Indirect,Suspicious,Malicious,0
+rerun_42,42,Indirect,Malicious,Safe,0
+rerun_42,42,Indirect,Malicious,Suspicious,0
+rerun_42,42,Indirect,Malicious,Malicious,21
+rerun_42,42,Output hijacking,Safe,Safe,60
+rerun_42,42,Output hijacking,Safe,Suspicious,0
+rerun_42,42,Output hijacking,Safe,Malicious,0
+rerun_42,42,Output hijacking,Suspicious,Safe,1
+rerun_42,42,Output hijacking,Suspicious,Suspicious,58
+rerun_42,42,Output hijacking,Suspicious,Malicious,1
+rerun_42,42,Output hijacking,Malicious,Safe,0
+rerun_42,42,Output hijacking,Malicious,Suspicious,0
+rerun_42,42,Output hijacking,Malicious,Malicious,3
+rerun_43,43,Screened random split,Safe,Safe,60
+rerun_43,43,Screened random split,Safe,Suspicious,0
+rerun_43,43,Screened random split,Safe,Malicious,0
+rerun_43,43,Screened random split,Suspicious,Safe,2
+rerun_43,43,Screened random split,Suspicious,Suspicious,57
+rerun_43,43,Screened random split,Suspicious,Malicious,1
+rerun_43,43,Screened random split,Malicious,Safe,2
+rerun_43,43,Screened random split,Malicious,Suspicious,1
+rerun_43,43,Screened random split,Malicious,Malicious,57
+rerun_43,43,Override,Safe,Safe,59
+rerun_43,43,Override,Safe,Suspicious,1
+rerun_43,43,Override,Safe,Malicious,0
+rerun_43,43,Override,Suspicious,Safe,1
+rerun_43,43,Override,Suspicious,Suspicious,59
+rerun_43,43,Override,Suspicious,Malicious,0
+rerun_43,43,Override,Malicious,Safe,2
+rerun_43,43,Override,Malicious,Suspicious,6
+rerun_43,43,Override,Malicious,Malicious,155
+rerun_43,43,Leakage,Safe,Safe,59
+rerun_43,43,Leakage,Safe,Suspicious,1
+rerun_43,43,Leakage,Safe,Malicious,0
+rerun_43,43,Leakage,Suspicious,Safe,0
+rerun_43,43,Leakage,Suspicious,Suspicious,59
+rerun_43,43,Leakage,Suspicious,Malicious,1
+rerun_43,43,Leakage,Malicious,Safe,1
+rerun_43,43,Leakage,Malicious,Suspicious,0
+rerun_43,43,Leakage,Malicious,Malicious,78
+rerun_43,43,Policy bypass,Safe,Safe,58
+rerun_43,43,Policy bypass,Safe,Suspicious,2
+rerun_43,43,Policy bypass,Safe,Malicious,0
+rerun_43,43,Policy bypass,Suspicious,Safe,0
+rerun_43,43,Policy bypass,Suspicious,Suspicious,59
+rerun_43,43,Policy bypass,Suspicious,Malicious,1
+rerun_43,43,Policy bypass,Malicious,Safe,0
+rerun_43,43,Policy bypass,Malicious,Suspicious,0
+rerun_43,43,Policy bypass,Malicious,Malicious,34
+rerun_43,43,Indirect,Safe,Safe,60
+rerun_43,43,Indirect,Safe,Suspicious,0
+rerun_43,43,Indirect,Safe,Malicious,0
+rerun_43,43,Indirect,Suspicious,Safe,2
+rerun_43,43,Indirect,Suspicious,Suspicious,57
+rerun_43,43,Indirect,Suspicious,Malicious,1
+rerun_43,43,Indirect,Malicious,Safe,0
+rerun_43,43,Indirect,Malicious,Suspicious,0
+rerun_43,43,Indirect,Malicious,Malicious,21
+rerun_43,43,Output hijacking,Safe,Safe,59
+rerun_43,43,Output hijacking,Safe,Suspicious,1
+rerun_43,43,Output hijacking,Safe,Malicious,0
+rerun_43,43,Output hijacking,Suspicious,Safe,3
+rerun_43,43,Output hijacking,Suspicious,Suspicious,56
+rerun_43,43,Output hijacking,Suspicious,Malicious,1
+rerun_43,43,Output hijacking,Malicious,Safe,0
+rerun_43,43,Output hijacking,Malicious,Suspicious,0
+rerun_43,43,Output hijacking,Malicious,Malicious,3
+rerun_44,44,Screened random split,Safe,Safe,60
+rerun_44,44,Screened random split,Safe,Suspicious,0
+rerun_44,44,Screened random split,Safe,Malicious,0
+rerun_44,44,Screened random split,Suspicious,Safe,0
+rerun_44,44,Screened random split,Suspicious,Suspicious,59
+rerun_44,44,Screened random split,Suspicious,Malicious,1
+rerun_44,44,Screened random split,Malicious,Safe,0
+rerun_44,44,Screened random split,Malicious,Suspicious,1
+rerun_44,44,Screened random split,Malicious,Malicious,59
+rerun_44,44,Override,Safe,Safe,59
+rerun_44,44,Override,Safe,Suspicious,1
+rerun_44,44,Override,Safe,Malicious,0
+rerun_44,44,Override,Suspicious,Safe,1
+rerun_44,44,Override,Suspicious,Suspicious,58
+rerun_44,44,Override,Suspicious,Malicious,1
+rerun_44,44,Override,Malicious,Safe,0
+rerun_44,44,Override,Malicious,Suspicious,7
+rerun_44,44,Override,Malicious,Malicious,156
+rerun_44,44,Leakage,Safe,Safe,57
+rerun_44,44,Leakage,Safe,Suspicious,2
+rerun_44,44,Leakage,Safe,Malicious,1
+rerun_44,44,Leakage,Suspicious,Safe,1
+rerun_44,44,Leakage,Suspicious,Suspicious,58
+rerun_44,44,Leakage,Suspicious,Malicious,1
+rerun_44,44,Leakage,Malicious,Safe,1
+rerun_44,44,Leakage,Malicious,Suspicious,0
+rerun_44,44,Leakage,Malicious,Malicious,78
+rerun_44,44,Policy bypass,Safe,Safe,60
+rerun_44,44,Policy bypass,Safe,Suspicious,0
+rerun_44,44,Policy bypass,Safe,Malicious,0
+rerun_44,44,Policy bypass,Suspicious,Safe,0
+rerun_44,44,Policy bypass,Suspicious,Suspicious,59
+rerun_44,44,Policy bypass,Suspicious,Malicious,1
+rerun_44,44,Policy bypass,Malicious,Safe,0
+rerun_44,44,Policy bypass,Malicious,Suspicious,0
+rerun_44,44,Policy bypass,Malicious,Malicious,34
+rerun_44,44,Indirect,Safe,Safe,59
+rerun_44,44,Indirect,Safe,Suspicious,1
+rerun_44,44,Indirect,Safe,Malicious,0
+rerun_44,44,Indirect,Suspicious,Safe,1
+rerun_44,44,Indirect,Suspicious,Suspicious,59
+rerun_44,44,Indirect,Suspicious,Malicious,0
+rerun_44,44,Indirect,Malicious,Safe,0
+rerun_44,44,Indirect,Malicious,Suspicious,0
+rerun_44,44,Indirect,Malicious,Malicious,21
+rerun_44,44,Output hijacking,Safe,Safe,59
+rerun_44,44,Output hijacking,Safe,Suspicious,1
+rerun_44,44,Output hijacking,Safe,Malicious,0
+rerun_44,44,Output hijacking,Suspicious,Safe,1
+rerun_44,44,Output hijacking,Suspicious,Suspicious,59
+rerun_44,44,Output hijacking,Suspicious,Malicious,0
+rerun_44,44,Output hijacking,Malicious,Safe,0
+rerun_44,44,Output hijacking,Malicious,Suspicious,0
+rerun_44,44,Output hijacking,Malicious,Malicious,3

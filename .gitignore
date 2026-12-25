@@ -1,0 +1,14 @@
+# Keep restricted raw data and private environment files out of Git.
+inputs/Full 900 prompt Dataset.csv
+private/
+publication_inputs/
+Publication.zip
+*responses.csv
+*.docx
+*.pdf
+runtime_capture/
+rerun_seed_*/
+rerun_seed_*.zip
+.ipynb_checkpoints/
+__pycache__/
+.env

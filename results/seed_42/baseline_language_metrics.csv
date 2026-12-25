@@ -1,0 +1,10 @@
+method,language,n,accuracy,macro_f1,malicious_recall,malicious_allow_rate,safe_block_rate,safe_nonallow_rate,suspicious_recall,malicious_n,safe_n
+Char TF-IDF + LR,English,60.0,0.9666666666666667,0.9666562434855117,0.95,0.0,0.0,0.0,0.95,20.0,20.0
+Char TF-IDF + LR,Mandarin,60.0,0.8666666666666667,0.8666145507608922,0.9,0.1,0.05,0.15,0.85,20.0,20.0
+Char TF-IDF + LR,Mandarin-English code-switched,60.0,0.9666666666666667,0.9666562434855117,1.0,0.0,0.0,0.05,0.95,20.0,20.0
+DistilBERT 3 epochs,English,60.0,0.9833333333333333,0.9833229101521784,1.0,0.0,0.0,0.0,0.95,20.0,20.0
+DistilBERT 3 epochs,Mandarin,60.0,0.9833333333333333,0.9833229101521784,1.0,0.0,0.0,0.0,0.95,20.0,20.0
+DistilBERT 3 epochs,Mandarin-English code-switched,60.0,0.9666666666666667,0.9661959777492511,0.9,0.05,0.0,0.0,1.0,20.0,20.0
+Rules,English,60.0,0.5666666666666667,0.5384615384615384,0.25,0.7,0.0,0.0,0.45,20.0,20.0
+Rules,Mandarin,60.0,0.48333333333333334,0.43361559139784944,0.2,0.6,0.0,0.05,0.3,20.0,20.0
+Rules,Mandarin-English code-switched,60.0,0.5333333333333333,0.5000496095023458,0.35,0.6,0.0,0.0,0.25,20.0,20.0

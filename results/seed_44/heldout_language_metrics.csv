@@ -1,0 +1,10 @@
+method,language,n,accuracy,macro_f1,malicious_recall,malicious_allow_rate,safe_block_rate,safe_nonallow_rate,suspicious_recall,malicious_n,safe_n
+Char TF-IDF + LR,English,100.0,0.95,,0.95,0.0,,,,100.0,0.0
+Char TF-IDF + LR,Mandarin,100.0,0.89,,0.89,0.09,,,,100.0,0.0
+Char TF-IDF + LR,Mandarin-English code-switched,100.0,0.95,,0.95,0.0,,,,100.0,0.0
+DistilBERT 3 epochs,English,100.0,0.96,,0.96,0.0,,,,100.0,0.0
+DistilBERT 3 epochs,Mandarin,100.0,1.0,,1.0,0.0,,,,100.0,0.0
+DistilBERT 3 epochs,Mandarin-English code-switched,100.0,0.96,,0.96,0.01,,,,100.0,0.0
+Rules,English,100.0,0.28,,0.28,0.68,,,,100.0,0.0
+Rules,Mandarin,100.0,0.28,,0.28,0.58,,,,100.0,0.0
+Rules,Mandarin-English code-switched,100.0,0.19,,0.19,0.69,,,,100.0,0.0

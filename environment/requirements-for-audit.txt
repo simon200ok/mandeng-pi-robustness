@@ -1,0 +1,6 @@
+# Versions used for the supplemental size-matched analysis
+pandas==2.2.3
+numpy==2.3.5
+scikit-learn==1.8.0
+huggingface-hub==0.36.2
+accelerate==1.16.0
