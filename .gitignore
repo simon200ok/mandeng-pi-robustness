@@ -1,5 +1,5 @@
 # Keep restricted raw data and private environment files out of Git.
-inputs/Full 900 prompt Dataset.csv
+# inputs/Full 900 prompt Dataset.csv
 private/
 publication_inputs/
 Publication.zip
